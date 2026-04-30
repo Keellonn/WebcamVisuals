@@ -1,0 +1,125 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, Segoe UI, Roboto, Arial, sans-serif;
+  text-rendering: optimizeLegibility;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  background: #090c17;
+  color: #f1f6ff;
+}
+
+.layout {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  padding: 14px;
+}
+
+.stage-shell {
+  position: relative;
+  border: 1px solid rgba(155, 192, 255, 0.3);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  background: #05070f;
+}
+
+#main-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  background: transparent;
+}
+
+.test-mode-panel h3 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  letter-spacing: 0.03em;
+  color: #dce9ff;
+}
+
+.test-mode-panel {
+  position: absolute;
+  left: 16px;
+  top: 16px;
+  width: 280px;
+  z-index: 3;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(4, 10, 22, 0.82);
+  border: 1px solid rgba(182, 204, 255, 0.3);
+  display: none;
+}
+
+.test-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.test-row strong {
+  color: #b7f0ff;
+  font-weight: 600;
+}
+
+.control-panel {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 210px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 4;
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(8, 12, 26, 0.82);
+  border: 1px solid rgba(175, 198, 255, 0.2);
+  backdrop-filter: blur(6px);
+}
+
+@media (max-width: 1100px) {
+  .test-mode-panel {
+    width: 230px;
+  }
+}
+
+.control-panel h2 {
+  margin: 0 0 4px;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+
+.control-panel label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.hint {
+  margin: 0;
+  font-size: 11px;
+  color: rgba(228, 238, 255, 0.74);
+}
